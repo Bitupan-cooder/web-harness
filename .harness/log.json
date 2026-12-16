@@ -1,0 +1,36 @@
+[
+  {
+    "project": "Try the Look. — Runway",
+    "macrostructure": "Editorial · Split Stage-and-Rail (minmax(0, 1fr) 380px desktop, diagonal classic line + bottom-sheet size picker mobile)",
+    "theme": "Custom pure-white gallery editorial (#ffffff stage, #151413 ink, #66625c muted, #0e0e0e accent, #c8c8c8 hairline)",
+    "components_used": [
+      "3D Ring & Classic Line Runway Stage",
+      "Custom \"Drag / View\" Inertia Cursor",
+      "\"View Look\" FLIP Lightbox with Numbered Product Pins",
+      "\"In This Look\" Panel & Size Picker + Bundle Footer",
+      "Styling Bag <dialog> & Toast (#bag-dialog, #bag-status)"
+    ],
+    "one_line_brief": "6-look Nike streetwear 3D runway ring with synchronized piece-by-piece and bundle shopping rail.",
+    "audit_verdict": "PASS"
+  },
+  {
+    "project": "Tea Town Thrift (@tea_townthrift)",
+    "macrostructure": "Catalogue (Visual inventory index with category tabs, numbered lot cards, sold archive table, and slide-over order-slip drawer)",
+    "theme": "Custom Warm Archival Assam Editorial (#F6EFE2 paper, #1A3324 forest, #14261B roast, #B9382C crimson, #9E3E1E terracotta, #645D53 bark)",
+    "components_used": [
+      "Order-Slip Drawer + Category Filter Tabs (TeaTownStorefront.tsx)"
+    ],
+    "one_line_brief": "Assam tea-estate parcel ledger storefront for @tea_townthrift (Moranhat, Assam) with category tabs, sold archive, and WhatsApp/call order-slip drawer.",
+    "audit_verdict": "PASS"
+  },
+  {
+    "project": "OVRA — Winter Kit Builder",
+    "macrostructure": "Modular 3-Slot Kit Configurator inside OVRA Violet Editorial",
+    "theme": "OVRA Violet / Orchid Editorial (#EFE6F1 bezel, #F4EEF6 panel, #26132A ink, #2D1833 pill, #C9B6CF line)",
+    "components_used": [
+      "OvraKitBuilder (React Bits TiltedCard + SpotlightCard Hybrid)"
+    ],
+    "one_line_brief": "Interactive 3-piece Winter Kit configurator with pointer-tracked 3D tilt, orchid spotlight glow, inline piece swapping, and live 15% bundle savings.",
+    "audit_verdict": "PASS"
+  }
+]

@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Try the Look. — Runway & Web-Harness AI Setup
 
-## Getting Started
+Next.js + React + TypeScript + GSAP e-commerce showcase (**Try the Look. — Runway**), built and orchestrated with the **`/web-harness`** multi-agent design & engineering pipeline.
 
-First, run the development server:
+---
+
+## Included AI Skills & Instruction Setup
+
+This repository includes the portable AI skill definitions under `skills/` (mirrored from `~/.agents/skills/`):
+
+| Skill | Purpose | Path |
+|---|---|---|
+| **`web-harness`** | 4-role sequential pipeline (`Art Director` → `Component Scout` → `Builder` → `Slop Auditor`) with PRD routing, GSAP motion engine, trending typography, and token-saving execution rules. | [skills/web-harness/SKILL.md](skills/web-harness/SKILL.md) |
+| **`motionsites-creative`** | Restaurant, hospitality, and creative brand templates (*Altitude*, *Seoul*, *Crumb*, *Scoop*, *Sugo*, *Frostgate*) paired with NanoBanana 3 (`image-generator`) photography and GSAP choreography. | [skills/motionsites-creative/SKILL.md](skills/motionsites-creative/SKILL.md) |
+| **`reverse-engineer-ui`** | REA-inspired single-pass `browser` recon for reference URLs: extracts `document.fonts`, `:root` tokens, `getComputedStyle()`, inline SVGs, and animations into `.harness/re-spec.md`, then verifies `localhost` side-by-side. | [skills/reverse-engineer-ui/SKILL.md](skills/reverse-engineer-ui/SKILL.md) |
+
+### Required Companion Skills
+
+Install the Hallmark design floor & Gemini frontend skills globally so `web-harness` can enforce all quality gates:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Hallmark (required design floor & sloplint gates)
+npx skills add nutlope/hallmark -g
+
+# Gemini Frontend Design (recommended)
+npx skills add google-gemini/demolab --skill gemini-frontend-design -g
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installing the Included Skills Locally
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Copy `skills/*` into your global Antigravity / agent skills directory (`~/.agents/skills/`):
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```powershell
+# Windows PowerShell
+Copy-Item -Path .\skills\* -Destination "$env:USERPROFILE\.agents\skills\" -Recurse -Force
+```
 
-## Learn More
+```bash
+# macOS / Linux
+cp -r ./skills/* ~/.agents/skills/
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## How the `/web-harness` Pipeline Works
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Preflight & PRD / Reference Routing**
+   - Reads your PRD or prompt and locks requirements, copy, and flows.
+   - If a **reference URL** is provided, **`reverse-engineer-ui`** runs a single-pass `browser` (`flash`) inspection and writes `.harness/re-spec.md`.
+   - For **creative / restaurant / motion-led** sites, **`motionsites-creative`** + **NanoBanana 3 (`image-generator`)** activate.
+2. **Art Director (`hallmark` + `research`)**
+   - Selects macrostructure, theme, **stylish trending typography** (`next/font/google` / `@font-face`), `:root` color tokens, and a **GSAP** motion budget in `.harness/direction.md` (≤ 25 lines).
+3. **Component Scout**
+   - Selects interactive UI elements and **GSAP (`gsap`, `ScrollTrigger`, `Flip`)** choreography in `.harness/components.md` (≤ 20 lines) with `prefers-reduced-motion: reduce` fallbacks.
+4. **Builder**
+   - Writes `tokens.css` first, generates bespoke photography via **NanoBanana 3** when needed, and implements the Next.js + React + GSAP app.
+5. **Slop Auditor & Live QA**
+   - Verifies **Hallmark Floor** rules (`overflow-x: clip`, `:focus-visible`, zero `transition: all`, no animated `width`/`height`/`top`/`left`), runs `npm run lint` + `npm run build`, checks `localhost` via `browser`, writes `.harness/audit.md`, and logs the build to `.harness/log.json`.
 
-## Deploy on Vercel
+### Usage Examples
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **With a PRD:** `/web-harness Build this SaaS landing page from the attached PRD using Next.js and GSAP.`
+- **With a Reference Website:** `/web-harness Reverse-engineer https://example.com and rebuild its exact UI/UX, animations, and interactions.`
+- **Creative / Restaurant Site:** `/web-harness Create an editorial restaurant website using motionsites-creative and NanoBanana 3.`
+- **Push to Figma:** Add `/figma-use` to export tokens, reusable components, and screens to Figma.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Running the Next.js App Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.

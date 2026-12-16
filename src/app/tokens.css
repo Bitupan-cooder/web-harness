@@ -1,0 +1,59 @@
+/* hallmark: custom editorial | catalogue | Tea Town Thrift — Warm Archival Assam Editorial */
+/* critique: Warm paper (#F6EFE2), tea-leaf forest (#1A3324), deep roast (#14261B), and rising-sun crimson (#B9382C) archival parcel ledger with Cormorant Garamond display and Libre Baskerville body. */
+
+:root {
+  /* Core Surfaces */
+  --tt-paper: #F6EFE2;
+  --tt-paper-bright: #FBF7EF;
+  --tt-paper-deep: #EDE4D3;
+  --tt-forest: #1A3324;
+  --tt-forest-hover: #22412E;
+  --tt-roast: #14261B;
+
+  /* Accents & Ink */
+  --tt-crimson: #B9382C;
+  --tt-crimson-hover: #9E2D23;
+  --tt-terracotta: #9E3E1E;
+  --tt-bark: #645D53;
+  --tt-on-forest: #F6EFE2;
+  --tt-on-forest-muted: #D5CCB9;
+  --tt-on-crimson: #FBF7EF;
+
+  /* Hairlines & Overlays */
+  --tt-hairline: #D8CEBE;
+  --tt-hairline-strong: #BFB39F;
+  --tt-hairline-dark: rgba(246, 239, 226, 0.22);
+  --tt-scrim: rgba(20, 38, 27, 0.52);
+  --tt-shadow-soft: 0 8px 24px rgba(20, 38, 27, 0.08);
+  --tt-shadow-drawer: -12px 0 36px rgba(20, 38, 27, 0.18);
+
+  /* Typography */
+  --tt-font-display: 'Cormorant Garamond', Georgia, serif;
+  --tt-font-body: 'Libre Baskerville', Georgia, serif;
+
+  /* Type Scale */
+  --tt-text-xs: 0.8125rem;
+  --tt-text-sm: 0.9375rem;
+  --tt-text-base: 1rem;
+  --tt-text-lg: 1.125rem;
+  --tt-text-xl: 1.375rem;
+  --tt-text-2xl: 1.875rem;
+  --tt-text-3xl: clamp(2.125rem, 3.2vw, 2.875rem);
+  --tt-text-hero: clamp(2.625rem, 4.6vw, 4rem);
+
+  /* Layout & Spacing */
+  --tt-container: 1280px;
+  --tt-gutter: clamp(1rem, 3vw, 2.25rem);
+  --tt-header-h: 72px;
+  --tt-drawer-w: 420px;
+
+  /* Radii */
+  --tt-radius-none: 0px;
+  --tt-radius-sm: 4px;
+  --tt-radius-md: 6px;
+
+  /* Motion */
+  --tt-dur-fast: 150ms;
+  --tt-dur-base: 240ms;
+  --tt-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
