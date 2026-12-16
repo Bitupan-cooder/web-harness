@@ -1,44 +1,33 @@
-# Try the Look. — Runway & Web-Harness AI Setup
+# Try the Look. — Runway & All-in-One Web-Harness AI Setup
 
-Next.js + React + TypeScript + GSAP e-commerce showcase (**Try the Look. — Runway**), built and orchestrated with the **`/web-harness`** multi-agent design & engineering pipeline.
+Next.js + React + TypeScript + GSAP e-commerce showcase (**Try the Look. — Runway**), bundled with the complete **`/web-harness`** multi-agent design & engineering skill suite.
 
 ---
 
-## Included AI Skills & Instruction Setup
+## One-Command Skill Installation (All-in-One)
 
-This repository includes the portable AI skill definitions under `skills/` (mirrored from `~/.agents/skills/`):
-
-| Skill | Purpose | Path |
-|---|---|---|
-| **`web-harness`** | 4-role sequential pipeline (`Art Director` → `Component Scout` → `Builder` → `Slop Auditor`) with PRD routing, GSAP motion engine, trending typography, and token-saving execution rules. | [skills/web-harness/SKILL.md](skills/web-harness/SKILL.md) |
-| **`motionsites-creative`** | Restaurant, hospitality, and creative brand templates (*Altitude*, *Seoul*, *Crumb*, *Scoop*, *Sugo*, *Frostgate*) paired with NanoBanana 3 (`image-generator`) photography and GSAP choreography. | [skills/motionsites-creative/SKILL.md](skills/motionsites-creative/SKILL.md) |
-| **`reverse-engineer-ui`** | REA-inspired single-pass `browser` recon for reference URLs: extracts `document.fonts`, `:root` tokens, `getComputedStyle()`, inline SVGs, and animations into `.harness/re-spec.md`, then verifies `localhost` side-by-side. | [skills/reverse-engineer-ui/SKILL.md](skills/reverse-engineer-ui/SKILL.md) |
-
-### Required Companion Skills
-
-Install the Hallmark design floor & Gemini frontend skills globally so `web-harness` can enforce all quality gates:
-
-```bash
-# Hallmark (required design floor & sloplint gates)
-npx skills add nutlope/hallmark -g
-
-# Gemini Frontend Design (recommended)
-npx skills add google-gemini/demolab --skill gemini-frontend-design -g
-```
-
-### Installing the Included Skills Locally
-
-Copy `skills/*` into your global Antigravity / agent skills directory (`~/.agents/skills/`):
+All required skills (`web-harness`, `hallmark`, `motionsites-creative`, and `reverse-engineer-ui`) are bundled together under `skills/`. Installing the harness installs everything at once:
 
 ```powershell
 # Windows PowerShell
-Copy-Item -Path .\skills\* -Destination "$env:USERPROFILE\.agents\skills\" -Recurse -Force
+.\install-skills.ps1
 ```
 
 ```bash
 # macOS / Linux
-cp -r ./skills/* ~/.agents/skills/
+bash ./install-skills.sh
 ```
+
+---
+
+## Bundled AI Skills (`skills/`)
+
+| Skill | Purpose | Path |
+|---|---|---|
+| **`web-harness`** | 4-role sequential pipeline (`Art Director` → `Component Scout` → `Builder` → `Slop Auditor`) with PRD routing, GSAP motion engine, trending typography, and token-saving execution rules. | [skills/web-harness/SKILL.md](skills/web-harness/SKILL.md) |
+| **`hallmark`** | Design floor, macrostructure, theme, and `sloplint` quality gates enforced across every build. | [skills/hallmark/SKILL.md](skills/hallmark/SKILL.md) |
+| **`motionsites-creative`** | Restaurant, hospitality, and creative brand templates (*Altitude*, *Seoul*, *Crumb*, *Scoop*, *Sugo*, *Frostgate*) paired with NanoBanana 3 (`image-generator`) photography and GSAP choreography. | [skills/motionsites-creative/SKILL.md](skills/motionsites-creative/SKILL.md) |
+| **`reverse-engineer-ui`** | REA-inspired single-pass `browser` recon for reference URLs: extracts `document.fonts`, `:root` tokens, `getComputedStyle()`, inline SVGs, and animations into `.harness/re-spec.md`, then verifies `localhost` side-by-side. | [skills/reverse-engineer-ui/SKILL.md](skills/reverse-engineer-ui/SKILL.md) |
 
 ---
 
